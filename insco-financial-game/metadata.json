@@ -1,0 +1,5 @@
+{
+  "name": "INSCO Financial Game",
+  "description": "A financial simulation game based on the INSCO 'Conta de Exploração' structure. Manage your store's performance through strategic decisions.",
+  "requestFramePermissions": []
+}
